@@ -24,7 +24,7 @@
 
 - 🌐 **Live Application (Vercel):** *Deploy and replace with* https://spendly-kappa-two.vercel.app/
 - 🧪 **Frictionless Demo Mode:** Available directly on the landing page via **Explore Demo** (no account required)
-- 📦 **GitHub Source Repository:** '(https://github.com/Sudeep-24/spendly)` *(update if your repo name differs)*
+- 📦 **GitHub Source Repository:** https://github.com/Sudeep-24/spendly 
 
 ---
 
