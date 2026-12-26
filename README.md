@@ -22,10 +22,9 @@
 
 ## 🔗 Live Project Links
 
-- 🌐 **Live Application (Vercel):** *Deploy and replace with* `https://<your-spendly-app>.vercel.app`
+- 🌐 **Live Application (Vercel):** *Deploy and replace with* https://spendly-kappa-two.vercel.app/
 - 🧪 **Frictionless Demo Mode:** Available directly on the landing page via **Explore Demo** (no account required)
-- 📦 **GitHub Source Repository:** `https://github.com/panchaksharayya12/spendly` *(update if your repo name differs)*
-- 🗄️ **Database Migration:** [`supabase/migrations/0001_initial_schema.sql`](supabase/migrations/0001_initial_schema.sql)
+- 📦 **GitHub Source Repository:** '(https://github.com/Sudeep-24/spendly)` *(update if your repo name differs)*
 
 ---
 
